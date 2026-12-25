@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | NOVA STORE</title>
+
+    <meta name="description"
+        content="Get in touch with NOVA STORE. Send us your questions and feedback.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                NOVA<span>.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+
+            <a href="cart.html" class="cart-link">
+                Cart <span id="cart-count">0</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation menu">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Contact Banner -->
+        <section class="shop-banner">
+            <div class="container">
+                <p>WE WOULD LOVE TO HEAR FROM YOU</p>
+                <h1>Contact Us</h1>
+                <p>Have a question? Send us a message.</p>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section">
+
+            <div class="container contact-layout">
+
+                <div class="contact-info">
+
+                    <p class="about-label">GET IN TOUCH</p>
+
+                    <h2>Let's Talk About Fashion.</h2>
+
+                    <p>
+                        Have questions about our products or need
+                        assistance? Our team is happy to help.
+                    </p>
+
+                    <div class="contact-detail">
+                        <h3>Email</h3>
+                        <p>support@novastore.com</p>
+                    </div>
+
+                    <div class="contact-detail">
+                        <h3>Location</h3>
+                        <p>Alexandria, Egypt</p>
+                    </div>
+
+                    <div class="contact-detail">
+                        <h3>Working Hours</h3>
+                        <p>Sunday - Thursday: 9 AM - 5 PM</p>
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+
+                    <form id="contact-form" novalidate>
+
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter your name">
+
+                            <small class="error-message" id="name-error"></small>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+
+                            <input
+                                type="text"
+                                id="email"
+                                placeholder="Enter your email">
+
+                            <small class="error-message" id="email-error"></small>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+
+                            <input
+                                type="text"
+                                id="subject"
+                                placeholder="Enter subject">
+
+                            <small class="error-message" id="subject-error"></small>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+
+                            <textarea
+                                id="message"
+                                rows="6"
+                                placeholder="Write your message"></textarea>
+
+                            <small class="error-message" id="message-error"></small>
+                        </div>
+
+
+                        <button type="submit" class="btn submit-btn">
+                            SEND MESSAGE →
+                        </button>
+
+                        <p id="form-success" class="success-message"></p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <h2>NOVA<span>.</span></h2>
+
+            <p>Modern fashion. Unique style. Your future.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="cart.html">Cart</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 NOVA STORE. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+   <script src="script.js"></script>
+
+</body>
+</html>

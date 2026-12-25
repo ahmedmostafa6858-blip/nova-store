@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | NOVA STORE</title>
+
+    <meta name="description"
+        content="Explore the latest fashion collection at NOVA STORE.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                NOVA<span>.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="cart.html" class="cart-link">
+                Cart <span id="cart-count">0</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation menu">
+                ☰
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- Shop Header -->
+    <main>
+
+        <section class="shop-banner">
+            <div class="container">
+                <p>DISCOVER YOUR STYLE</p>
+                <h1>Our Collection</h1>
+                <p>Find your perfect look with NOVA STORE.</p>
+            </div>
+        </section>
+
+
+        <!-- Products -->
+        <section class="section">
+            <div class="container">
+
+                <div class="shop-toolbar">
+
+                    <h2>All Products</h2>
+
+                    <input
+                        type="text"
+                        id="product-search"
+                        placeholder="Search products..."
+                        aria-label="Search products">
+
+                </div>
+
+                <div class="product-grid" id="shop-products">
+                    <!-- Products will appear here using JavaScript -->
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <h2>NOVA<span>.</span></h2>
+
+            <p>Modern fashion. Unique style. Your future.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="cart.html">Cart</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © 2026 NOVA STORE. All Rights Reserved.
+            </p>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
